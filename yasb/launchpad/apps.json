@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Telegram",
+    "path": "C:\\Users\\azelm\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Telegram.lnk",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\telegram_1759947572364.png",
+    "type": "app",
+    "id": 1759947572365
+  },
+  {
+    "title": "Spotify",
+    "path": "C:\\Users\\azelm\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Spotify.lnk",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\spotify_1759996912440.png",
+    "type": "app",
+    "id": 1759996912441
+  },
+  {
+    "title": "Zen",
+    "path": "C:\\Users\\azelm\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Zen.lnk",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\zen_1763389749912.png",
+    "type": "app",
+    "id": 1760699327815
+  },
+  {
+    "title": "elyPrismLauncher",
+    "path": "D:\\Games\\ElyPrismLauncher-Windows-MSVC-Portable-9.5\\elyprismlauncher.exe",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\elyprismlauncher_1763397271373.png",
+    "type": "app",
+    "id": 1763397271374
+  },
+  {
+    "title": "Legacy Launcher Stable",
+    "path": "\"D:\\Games\\Minecraft\\TL.exe\"",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\legacy_launcher_stable_1759947946922.png",
+    "type": "app",
+    "id": 1759947946923
+  },
+  {
+    "title": "Discord",
+    "path": "C:\\Users\\azelm\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Discord Inc\\Discord.lnk",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\discord_1759947625053.png",
+    "type": "app",
+    "id": 1759947625054
+  },
+  {
+    "title": "Reg Organizer",
+    "path": "C:\\Users\\azelm\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Reg Organizer\\Reg Organizer.lnk",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\reg_organizer_1759998356389.png",
+    "type": "app",
+    "id": 1759947642033
+  },
+  {
+    "title": "VIA",
+    "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VIA.lnk",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\via_1759947656385.png",
+    "type": "app",
+    "id": 1759947656386
+  },
+  {
+    "title": "FlydigiSpaceStation",
+    "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\FlydigiSpaceStation.lnk",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\flydigispacestation_1759947683304.png",
+    "type": "app",
+    "id": 1759947683304
+  },
+  {
+    "title": "Cemu",
+    "path": "C:\\Users\\azelm\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Cemu.lnk",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\cemu_1759947978043.png",
+    "type": "app",
+    "id": 1759947978044
+  },
+  {
+    "title": "MSIAft",
+    "path": "D:/Utilities/MSI Afterburner/MSIAfterburner.exe",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\msiafterburner_1759947867522.png",
+    "type": "app",
+    "id": 1759947867523
+  },
+  {
+    "title": "R5SOFT",
+    "path": "D:\\Utilities\\R5SOFT.exe",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\r5soft_1760003608335.png",
+    "type": "app",
+    "id": 1760003608335
+  },
+  {
+    "title": "osu!",
+    "path": "C:\\Users\\azelm\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\osu!.lnk",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\osu_1760000441678.png",
+    "type": "app",
+    "id": 1760000441679
+  },
+  {
+    "title": "Steam",
+    "path": "D:\\Utilities\\Steam\\steam.exe",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\steam_1759998122443.png",
+    "type": "app",
+    "id": 1759998122444
+  },
+  {
+    "title": "God of War",
+    "path": "D:/Games/God of War/GoW.exe",
+    "icon": "C:\\Users\\azelm\\.config\\yasb\\launchpad\\icons\\god_of_war_1761034140295.png",
+    "type": "app",
+    "id": 1761034082113
+  }
+]

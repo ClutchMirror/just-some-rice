@@ -1,0 +1,76 @@
+{
+  "app_specific_configuration_path": "$Env:USERPROFILE/applications.json",
+  "window_hiding_behaviour": "Cloak",
+  "mouse_follows_focus": false,
+  "cross_monitor_move_behaviour": "Insert",
+  "global_work_area_offset": {
+    "bottom": 1,
+    "left": 2,
+    "right": 4,
+    "top": 1
+  },
+  "default_workspace_padding": 2,
+  "default_container_padding": 2,
+  "border": false,
+  "border_width": 2,
+  "border_offset": -1,
+  "transparency": true,
+  "transparency_alpha": 190,
+  "animation": {
+    "enabled":true,
+    "fps": 144,
+    "duration": 220,
+      "style": {
+        "movement": "EaseOutExpo",
+        "transparency": "Linear"
+    }
+  },
+  "border_colours": {
+    "single": "#929292ff",
+    "unfocused": "#363636",
+    "monocle": "#929292ff",
+    "floating": "#929292ff"
+  },
+  "monitors": [
+    {
+      "workspaces": [
+        {
+          "name": "一",
+          "layout": "BSP"
+        },
+        {
+          "name": "二",
+          "layout": "BSP"
+        },
+        {
+          "name": "三",
+          "layout": "BSP"
+        },
+        {
+          "name": "四",
+          "layout": "BSP"
+        },
+        {
+          "name": "五",
+          "layout": "BSP"
+        },
+        {
+          "name": "六",
+          "layout": "BSP"
+        },
+        {
+          "name": "七",
+          "layout": "BSP"
+        },
+        {
+	  "name": "八",
+	  "layout": "BSP"
+	},
+	{
+          "name": "九",
+	  "layout": "BSP"
+	}
+      ]
+    }
+  ]
+}

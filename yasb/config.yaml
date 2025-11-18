@@ -1,0 +1,541 @@
+watch_stylesheet: true
+watch_config: true
+debug: false
+update_check: true # Enable automatic update check.
+komorebi:
+  start_command: "komorebic start --whkd"
+  stop_command: "komorebic stop --whkd"
+  reload_command: "komorebic stop --whkd && komorebic start --whkd"
+bars:
+  main-mon:
+    enabled: true
+    screens: ["27G1G4"]
+    class_name: "yasb-bar"
+    alignment:
+      position: "top"
+      center: false
+    animation:
+      enabled: true
+      duration: 600
+    blur_effect:
+      enabled: false
+      acrylic: false
+      dark_mode: true
+      round_corners: true
+      border_color: "None"
+    window_flags:
+      always_on_top: true
+      windows_app_bar: true
+      hide_on_fullscreen: true
+    dimensions:
+      width: "100%"
+      height: 30
+    padding:
+      top: 0
+      left: 0
+      bottom: 0
+      right: 0
+    widgets:
+      left: [
+        "komorebi_workspaces",
+        "komorebi_active_layout",
+        "active_window",
+      ]
+      center: [
+        #"clock", 
+        "media",
+        "cava",
+      ]
+      right: [
+        "systray",
+        "launchpad",
+        "cpu",
+        "memory",
+        "volume",
+        "power_menu",
+      ]
+  secondary-bar:
+    enabled: false
+    screens: ["27G1G4"]
+    class_name: "yasb-bar2"
+    alignment:
+      position: "top"
+      center: true
+    window_flags:
+      always_on_top: true
+      windows_app_bar: true
+      hide_on_fullscreen: true
+    dimensions:
+      width: "100%"
+      height: 20
+    padding:
+      top: 30
+      left: 0
+      bottom: 0
+      right: 0
+    widgets:
+     left: [
+      #"media",
+      #"active_window",
+      # "clock"
+     ]
+     center: [
+      #"media",
+      #"cava",
+      #"active_window"
+      ]
+     right: [
+      #"media",
+      #"active_window"
+     ]
+  desktop-bar:
+    enabled: false
+    screens: ["27G1G4"]
+    class_name: "yasb-bar4"
+    alignment:
+      position: "bottom"
+      center: false
+    window_flags:
+      always_on_top: false
+      windows_app_bar: false
+      hide_on_fullscreen: true
+    dimensions:
+      width: "100%"
+      height: 1041
+    padding:
+      top: 0
+      left: 0
+      bottom: 0
+      right: 0
+  left-mon:
+    enabled: true
+    screens: ["LEN T22i-10"]
+    class_name: "yasb-bar3"
+    alignment:
+      position: "top"
+      center: false
+    blur_effect:
+      enabled: false
+      acrylic: false
+      dark_mode: true
+      round_corners: true
+      border_color: "None"
+    window_flags:
+      always_on_top: true
+      windows_app_bar: true
+      hide_on_fullscreen: true
+    dimensions:
+      width: "100%"
+      height: 30
+    padding:
+      top: 0
+      left: 0
+      bottom: 0
+      right: 0
+    widgets:
+      left: [
+        "komorebi_workspaces",
+        #"systray"
+        "komorebi_active_layout"
+      ]
+      center: [
+        "clock",
+      ]
+      right: [
+        "active_window",
+      ]
+  secondary-bar2:
+    enabled: false
+    screens: ["LEN T22i-10"]
+    class_name: "yasb-bar6"
+    alignment:
+      position: "top"
+      center: true
+    window_flags:
+      always_on_top: true
+      windows_app_bar: true
+      hide_on_fullscreen: true
+    dimensions:
+      width: "100%"
+      height: 20
+    padding:
+      top: 30
+      left: 0
+      bottom: 0
+      right: 0
+    widgets:
+     left: [
+      #"media",
+      #"active_window",
+      # "clock"
+     ]
+     center: [
+      #"media",
+      #"cava",
+      #"active_window"
+      ]
+     right: [
+      #"media",
+      #"active_window"
+     ]
+  desktop-bar2:
+    enabled: false
+    screens: ["LEN T22i-10"]
+    class_name: "yasb-bar5"
+    alignment:
+      position: "bottom"
+      center: false
+    window_flags:
+      always_on_top: false
+      windows_app_bar: false
+      hide_on_fullscreen: true
+    dimensions:
+      width: "100%"
+      height: 1880
+    padding:
+      top: 0
+      left: 0
+      bottom: 0
+      right: 0
+widgets:
+  systray:
+    type: "yasb.systray.SystrayWidget"
+    options:
+      class_name: "systray"
+      label_collapsed: "\uf060"
+      label_expanded: "\uf061"
+      label_position: "right" # Can be "left" or "right"
+      icon_size: 12 # Can be any integer between 8 and 64
+      pin_click_modifier: "alt" # Can be "ctrl", "alt" or "shift"
+      show_unpinned: false
+      show_unpinned_button: true
+      show_battery: false
+      show_volume: false
+      show_network: false
+      btn_shadow:
+        enabled: false
+        color: "black"
+        radius: 3
+        offset: [ 1, 1 ]
+  cava:
+    type: "yasb.cava.CavaWidget"
+    options:
+      bar_height: 15
+      min_bar_height: 1
+      gradient: 0
+      foreground: "#ffffff"
+      gradient_color_1: '#A3C7C5'
+      gradient_color_2: '#8CECE1'
+      gradient_color_3: '#34F9E7'
+      bars_number: 14
+      bar_spacing: 2
+      bar_width: 4
+      bar_type: "bars_mirrored"
+      framerate: 60
+      hide_empty: true
+  disk:
+    type: "yasb.disk.DiskWidget"
+    options:
+        label: "<span>\uf473</span>"
+        label_alt: "<span>\uf473</span>"
+        group_label:
+          volume_labels: ["C", "D", "E", "F"]
+          show_label_name: true 
+          blur: True
+          round_corners: True
+          round_corners_type: "normal"
+          border_color: "none"
+          alignment: "right"
+          direction: "down"
+          distance: 6
+        callbacks:
+          on_left: "toggle_group"
+  home:
+    type: "yasb.home.HomeWidget"
+    options:
+      label: "\ueb27"
+      menu_list:
+        - { title: "Downloads", path: "C:\\Users\\azelm\\Downloads"}
+        - { title: "Games", path: "D:\\Games"}
+        - { title: "Utilities", path: "D:\\Utilities"}
+        - { title: "Screenshots", path: "D:\\Utilities\\ShareX\\Screenshots"}
+      system_menu: false
+      power_menu: false
+      blur: true
+      round_corners: true
+      round_corners_type: "normal"
+      border_color: ""
+      distance: 12
+      container_padding:
+        top: 0
+        left: 0
+        bottom: 0
+        right: 0
+  media:
+    type: "yasb.media.MediaWidget"
+    options:
+      label: "\uf001 Currently Playing: {title}"
+      label_alt: "~ Music: {artist} • {title} ~"
+      max_field_size:
+        label: 75
+        label_alt: 40
+      show_thumbnail: false
+      controls_only: false
+      controls_hide: true
+      controls_left: true
+      hide_empty: false
+      callbacks: 
+        on_left: "toggle_media_menu"
+        on_right: "toggle_label"
+      thumbnail_alpha: 80
+      thumbnail_padding: 24
+      thumbnail_corner_radius: 0
+      thumbnail_edge_fade: true
+      icons:
+        prev_track: "\udb81\udcae"
+        next_track: "\udb81\udcad"
+        play: "\uf04b"
+        pause: "\uf04c"
+      media_menu:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "system"
+        alignment: "left"
+        direction: "down"
+        offset_top: 0
+        offset_left: 0
+        thumbnail_corner_radius: 8
+        thumbnail_size: 120
+        max_title_size: 80
+        max_artist_size: 20
+        show_source: true
+      media_menu_icons:
+        play: "\uf04b"
+        pause: "\uf04c"
+        prev_track: "\udb81\udcae"
+        next_track: "\udb81\udcad"
+  cpu:
+    type: "yasb.cpu.CpuWidget"
+    options:
+      label: "CPU: {info[percent][total]}%"
+      label_alt: "<span>\uf437</span>{info[histograms][cpu_percent]}"
+      update_interval: 2000
+      histogram_icons:
+        - '\u2581' # 0%
+        - '\u2581' # 10%
+        - '\u2582' # 20%
+        - '\u2583' # 30%
+        - '\u2584' # 40%
+        - '\u2585' # 50%
+        - '\u2586' # 60%
+        - '\u2587' # 70%
+        - '\u2588' # 80%+
+      histogram_num_columns: 8
+      callbacks:
+        on_left: "do_nothing"
+        on_right: "exec cmd /c Taskmgr"
+      label_shadow:
+        enabled: false
+        color: "black"
+        radius: 3
+        offset: [ 1, 1 ]
+  memory:
+    type: "yasb.memory.MemoryWidget"
+    options:
+      label: "MEM: {virtual_mem_free}"
+      label_alt: "<span>\uefc5</span> VIRT: {virtual_mem_percent}% SWAP: {swap_mem_percent}%"
+      update_interval: 5000
+      callbacks:
+        on_left: "do_nothing"
+        on_middle: "do_nothing"
+        on_right: "do_nothing"
+      memory_thresholds:
+        low: 25
+        medium: 50
+        high: 90
+      label_shadow:
+        enabled: false
+        color: "black"
+        radius: 1
+        offset: [ 1, 1 ]       
+  active_window:
+    type: "yasb.active_window.ActiveWindowWidget"
+    options:
+      label: "{win[title]}"
+      label_alt: "[class_name='{win[class_name]}' exe='{win[process][name]}' hwnd={win[hwnd]}]"
+      label_no_window: ""
+      label_icon: false
+      label_icon_size: 14
+      max_length: 50
+      max_length_ellipsis: "..."
+      monitor_exclusive: true
+  launchpad:
+    type: "yasb.launchpad.LaunchpadWidget"
+    options:
+      label: ""
+      search_placeholder: "here..."
+      app_icon_size: 48
+      window:
+        fullscreen: False
+        width: 900
+        height: 325
+        overlay_block: true
+      window_style:
+        enable_blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "none"
+      window_animation:
+        fade_in_duration: 150
+        fade_out_duration: 150
+      callbacks:
+        on_left: "toggle_launchpad"
+      app_title_shadow:
+        enabled: false
+        color: "#00000090"
+        offset: [1, 1]
+        radius: 2
+      app_icon_shadow:
+        enabled: false
+        color: "#00000090"
+        offset: [0, 2]
+        radius: 8
+  clock:
+    type: "yasb.clock.ClockWidget"
+    options:
+      label: "{%H:%M:%S}"
+      label_alt: "{%A, %d %B %Y %H:%M}"
+      timezones: []
+      calendar: 
+        blur: True
+        round_corners: True
+        round_corners_type: "normal"
+        border_color: None
+        alignment: "center"
+        direction: "down"
+        offset_left: 0
+      callbacks:
+        on_left: "toggle_label"
+        on_right: "toggle_calendar"
+  komorebi_workspaces:
+    type: "komorebi.workspaces.WorkspaceWidget"
+    options:
+      label_offline: "\u23fc Offline"
+      label_workspace_btn: "{index}"
+      label_workspace_active_btn: "{index}"
+      label_workspace_populated_btn: "{index}"
+      label_zero_index: false
+      hide_empty_workspaces: true
+      hide_if_offline: true
+      animation: false
+      container_padding:
+        top: 0
+        left: 0
+        bottom: 0
+        right: 0
+  komorebi_active_layout:
+    type: "komorebi.active_layout.ActiveLayoutWidget"
+    options:
+      hide_if_offline: true
+      label: "{icon}"
+      layouts:
+        [
+          "bsp",
+          "columns",
+          "rows",
+          "grid",
+          "vertical_stack",
+          "horizontal_stack",
+          "ultrawide_vertical_stack",
+          "right_main_vertical_stack",
+          "scrolling"
+        ]
+      layout_icons:
+        bsp: "<span>\uebeb</span>"
+        columns: "<span>\uebf7</span>"
+        rows: "<span>\uec01</span>"
+        grid: "<span>\uebef</span>"
+        vertical_stack: "<span>\uebee</span>"
+        horizontal_stack: "<span>\udb81\udefb</span>"
+        ultrawide_vertical_stack: "<span>\uebf0</span>"
+        right_main_vertical_stack: "<span>\uec02</span>"
+        scrolling: "<span>\uebf4</span>"
+      container_padding:
+        top: 0
+        left: 0
+        bottom: 0
+        right: 0
+      callbacks:
+        on_left: "next_layout"
+        on_right: "prev_layout"
+  volume:
+    type: "yasb.volume.VolumeWidget"
+    options:
+      label: "VOL: {level}"
+      label_alt: "{volume}"
+      tooltip: false
+      volume_icons:
+        - "\ueee8"
+        - "\uf026"
+        - "\uf027"
+        - "\uf027"
+        - "\uf028"
+      callbacks:
+        on_left: "do_nothing"
+        on_right: "toggle_mute"
+      audio_menu:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "system"
+        alignment: "right"
+        direction: "down"
+        distance: 6
+      label_shadow:
+        enabled: false
+        color: "red"
+        radius: 3
+        offset: [ 1, 1 ]     
+  microphone:
+    type: "yasb.microphone.MicrophoneWidget"
+    options:
+      label: "<span>{icon}</span> {level}"
+      label_alt: "<span>{icon}</span> {level}%"
+      icons:
+        normal: "\udb80\udf6c"
+        muted: "\udb80\udf6d"
+      callbacks:
+        on_left: "toggle_mute"
+        on_middle: "toggle_label"
+        on_right: "exec cmd.exe /c start ms-settings:sound"
+  power_menu:
+    type: "yasb.power_menu.PowerMenuWidget"
+    options:
+      label: "\uf011"
+      uptime: True
+      blur: true
+      blur_background: true
+      animation_duration: 300
+      button_row: 4
+      buttons:
+        signout: ["\udb80\udf43", "Sign out"]
+        restart: ["\uead2", "Restart"]
+        shutdown: ["\uf011", "Shut Down"]
+        cancel: ["󰜺", "Cancel"]
+  apps:
+    type: "yasb.applications.ApplicationsWidget"
+    options:
+      container_padding:
+        top: 0
+        left: 0
+        bottom: 0
+        right: 0
+      label: "{data}"
+      app_list:
+#        - { icon: "\uf489", launch: "wt" }    
+#        - { icon: "\uf1ff",launch: "C:\\Users\\azelm\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Discord Inc\\Discord.lnk" }
+#        - { icon: "\ue217",launch: "D:\\Utilities\\Telegram Desktop\\Telegram.exe" }    
+#        - { icon: "\uf1bc", launch: "C:\\Users\\azelm\\AppData\\Roaming\\Spotify\\Spotify.exe" }
+#        - { icon: "\uf1b6", launch: "D:\\Utilities\\Steam\\steam.exe" }
+#        - { icon: "\ued40", launch: "C:\\Users\\azelm\\AppData\\Local\\Yandex\\YandexBrowser\\Application\\browser.exe" }

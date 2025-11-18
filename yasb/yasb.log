@@ -1,0 +1,577 @@
+2025-11-16 22:39:05,397 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-16 22:40:19,284 [INFO] [MainThread] [root/bar_manager.py:71]: Screens updated. Re-initialising all bars.
+2025-11-16 22:40:19,284 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of screen update.
+2025-11-16 22:40:19,395 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-11-16 22:40:19,395 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-11-16 22:40:19,395 [INFO] [MainThread] [root/bar.py:147]: Screen geometry changed. Updating position for bar (left-mon_LEN T22i-10_e98428e3)
+2025-11-16 22:40:19,411 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping SystemEventListener...
+2025-11-16 22:40:19,411 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping KomorebiEventListener...
+2025-11-16 22:40:19,418 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-16 22:40:19,418 [DEBUG] [MainThread] [systray_widget/systray.py:513]: Saving state to disk
+2025-11-16 22:40:19,419 [DEBUG] [MainThread] [systray_widget/systray.py:517]: Saving state to C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-16 22:40:19,420 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-11-16 22:40:19,425 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-11-16 22:40:19,426 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-11-16 22:40:19,445 [INFO] [Dummy-6] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-11-16 22:40:19,465 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 66916
+2025-11-16 22:40:19,465 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 66914
+2025-11-16 22:40:19,661 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-16 22:40:19,662 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-16 22:40:19,662 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-16 22:40:19,712 [WARNING] [MainThread] [root/bar_manager.py:112]: Screen '27G1G4' from config not found among connected screens.
+2025-11-16 22:40:19,712 [WARNING] [MainThread] [root/bar_manager.py:127]: Screen '27G1G4' from config not found among connected screens.
+2025-11-16 22:40:19,778 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-16 22:40:20,033 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-16 22:40:20,033 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-16 22:40:20,034 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-16 22:40:20,034 [INFO] [Dummy-5] [root/event_listener.py:51]: Created named pipe yasb-15cab480-c324-11f0-a5c0-10ffe005f6c7
+2025-11-16 22:40:20,098 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-16 22:40:20,098 [DEBUG] [Dummy-9] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-16 22:40:20,130 [INFO] [Dummy-5] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-15cab480-c324-11f0-a5c0-10ffe005f6c7
+2025-11-16 22:40:25,706 [INFO] [MainThread] [root/bar_manager.py:71]: Screens updated. Re-initialising all bars.
+2025-11-16 22:40:25,706 [INFO] [MainThread] [root/controller.py:15]: Reloading Application because of screen update.
+2025-11-16 22:40:25,820 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-11-16 22:40:25,820 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-11-16 22:40:25,832 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping SystemEventListener...
+2025-11-16 22:40:25,832 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping KomorebiEventListener...
+2025-11-16 22:40:25,833 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-11-16 22:40:25,836 [DEBUG] [Dummy-9] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-11-16 22:40:25,838 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-11-16 22:40:26,100 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-16 22:40:26,100 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-16 22:40:26,102 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-16 22:40:26,215 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-11-16 22:40:26,624 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-16 22:40:26,704 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-16 22:40:26,704 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-16 22:40:26,705 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-16 22:40:26,729 [INFO] [Dummy-6] [root/event_listener.py:51]: Created named pipe yasb-19c4bdb9-c324-11f0-9989-10ffe005f6c7
+2025-11-16 22:40:26,770 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-16 22:40:26,771 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-16 22:40:26,772 [DEBUG] [MainThread] [systray_widget/systray.py:535]: Loading state from C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-16 22:40:26,773 [DEBUG] [TrayMonitor] [systray_widget/systray.py:58]: Systray thread is starting...
+2025-11-16 22:40:26,773 [DEBUG] [TaskbarService] [systray_widget/systray.py:72]: TaskbarService thread is starting...
+2025-11-16 22:40:26,777 [DEBUG] [TaskbarService] [root/tasks_service.py:75]: Found yasb systray hwnd: 459046
+2025-11-16 22:40:26,777 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 459046
+2025-11-16 22:40:26,795 [DEBUG] [MainThread] [systray_widget/systray.py:285]: Systray thread started
+2025-11-16 22:40:26,842 [INFO] [Dummy-6] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-19c4bdb9-c324-11f0-9989-10ffe005f6c7
+2025-11-16 22:40:26,996 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 459046
+2025-11-16 22:40:26,996 [DEBUG] [TrayMonitor] [systray_widget/tray_monitor.py:228]: Finding real tray hwnd
+2025-11-16 22:40:27,000 [DEBUG] [MainThread] [systray_widget/tray_monitor.py:154]: Sending TaskbarCreated message: 49277
+2025-11-16 22:40:37,234 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget powermenu --follow-focus
+2025-11-16 22:40:40,517 [INFO] [MainThread] [root/controller.py:35]: Exiting Application...
+2025-11-16 22:40:40,632 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-11-16 22:40:40,632 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-11-16 22:40:40,632 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping KomorebiEventListener...
+2025-11-16 22:40:40,632 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping SystemEventListener...
+2025-11-16 22:40:40,635 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-16 22:40:40,635 [DEBUG] [MainThread] [systray_widget/systray.py:513]: Saving state to disk
+2025-11-16 22:40:40,635 [DEBUG] [MainThread] [systray_widget/systray.py:517]: Saving state to C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-16 22:40:40,639 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-11-16 22:40:40,647 [INFO] [Dummy-6] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-11-16 22:40:40,648 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-11-16 22:40:40,648 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-11-16 22:40:40,669 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 198114
+2025-11-16 22:40:40,669 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 459046
+2025-11-17 13:19:53,686 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-17 13:19:53,687 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-17 13:19:53,687 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-17 13:19:53,949 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-11-17 13:19:54,977 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-17 13:19:56,562 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-17 13:19:56,562 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-17 13:19:56,563 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-17 13:19:56,621 [INFO] [Dummy-6] [root/event_listener.py:51]: Created named pipe yasb-f70df0fb-c39e-11f0-8ec2-10ffe005f6c7
+2025-11-17 13:19:56,672 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-17 13:19:56,672 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-17 13:19:56,673 [DEBUG] [MainThread] [systray_widget/systray.py:535]: Loading state from C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 13:19:56,685 [DEBUG] [TaskbarService] [systray_widget/systray.py:72]: TaskbarService thread is starting...
+2025-11-17 13:19:56,685 [DEBUG] [TrayMonitor] [systray_widget/systray.py:58]: Systray thread is starting...
+2025-11-17 13:19:56,688 [DEBUG] [TaskbarService] [root/tasks_service.py:75]: Found yasb systray hwnd: 66604
+2025-11-17 13:19:56,688 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 66604
+2025-11-17 13:19:56,706 [DEBUG] [TrayMonitor] [systray_widget/tray_monitor.py:228]: Finding real tray hwnd
+2025-11-17 13:19:56,743 [DEBUG] [MainThread] [systray_widget/systray.py:285]: Systray thread started
+2025-11-17 13:19:56,943 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 66604
+2025-11-17 13:19:56,950 [DEBUG] [MainThread] [systray_widget/tray_monitor.py:154]: Sending TaskbarCreated message: 49302
+2025-11-17 13:19:58,596 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:19:58,596 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:20:01,052 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:20:01,052 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:20:05,191 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:20:05,191 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:20:05,282 [ERROR] [TrayMonitor] [root/app_icons.py:170]: GetIconInfo failed: 0
+2025-11-17 13:20:05,289 [ERROR] [TrayMonitor] [root/app_icons.py:170]: GetIconInfo failed: 0
+2025-11-17 13:20:06,280 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:20:06,280 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:20:08,101 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:20:08,101 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:20:17,019 [INFO] [Dummy-6] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-f70df0fb-c39e-11f0-8ec2-10ffe005f6c7
+2025-11-17 13:23:56,028 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:23:56,028 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:24:27,396 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 13:24:27,425 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 13:24:30,759 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:24:30,761 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:25:19,651 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 13:25:19,659 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 13:25:24,917 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:25:24,917 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:29:30,138 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:29:30,138 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:30:33,768 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 13:30:33,777 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 13:31:32,662 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:31:32,665 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:31:35,675 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:31:35,677 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:31:35,679 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:31:35,681 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:31:35,683 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:31:35,687 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:31:36,678 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:31:36,678 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:33:59,941 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:33:59,944 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:34:05,313 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:34:05,316 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:34:05,318 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:34:05,320 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:34:06,318 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:34:06,318 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:34:17,837 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:34:17,837 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:34:26,027 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:34:26,027 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:34:26,415 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:34:26,417 [ERROR] [MainThread] [root/volume.py:560]: Failed to initialize volume interface: (-2147023728, 'Элемент не найден.', (None, None, None, 0, None))
+2025-11-17 13:34:39,036 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:34:39,036 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 13:44:10,671 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 13:44:10,681 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 13:44:12,381 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 13:45:01,170 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 13:45:01,170 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 14:54:34,082 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 14:54:34,082 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 14:57:59,820 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 14:57:59,831 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 14:58:05,735 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 14:58:05,747 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 14:58:08,172 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 14:58:08,187 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 15:33:05,963 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 15:33:05,974 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 15:39:04,213 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 15:39:04,224 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:02:28,587 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:02:28,598 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:03:06,881 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:03:13,313 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-17 16:03:13,313 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-17 16:03:13,314 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-17 16:03:13,578 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-11-17 16:03:14,490 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-17 16:03:16,034 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-17 16:03:16,034 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-17 16:03:16,035 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-17 16:03:16,111 [INFO] [Dummy-6] [root/event_listener.py:51]: Created named pipe yasb-c7fecef8-c3b5-11f0-acaa-10ffe005f6c7
+2025-11-17 16:03:16,174 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-17 16:03:16,176 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-17 16:03:16,178 [DEBUG] [MainThread] [systray_widget/systray.py:535]: Loading state from C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 16:03:16,209 [DEBUG] [TrayMonitor] [systray_widget/systray.py:58]: Systray thread is starting...
+2025-11-17 16:03:16,209 [DEBUG] [TaskbarService] [systray_widget/systray.py:72]: TaskbarService thread is starting...
+2025-11-17 16:03:16,213 [DEBUG] [TaskbarService] [root/tasks_service.py:75]: Found yasb systray hwnd: 460550
+2025-11-17 16:03:16,213 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 460550
+2025-11-17 16:03:16,232 [DEBUG] [MainThread] [systray_widget/systray.py:285]: Systray thread started
+2025-11-17 16:03:16,238 [INFO] [Dummy-6] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-c7fecef8-c3b5-11f0-acaa-10ffe005f6c7
+2025-11-17 16:03:16,432 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 460550
+2025-11-17 16:03:16,432 [DEBUG] [TrayMonitor] [systray_widget/tray_monitor.py:228]: Finding real tray hwnd
+2025-11-17 16:03:16,438 [DEBUG] [MainThread] [systray_widget/tray_monitor.py:154]: Sending TaskbarCreated message: 49302
+2025-11-17 16:03:17,459 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:03:17,459 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:03:20,450 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:03:20,452 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:03:24,743 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:03:24,756 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:03:55,894 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:18:16,115 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget powermenu --follow-focus
+2025-11-17 16:18:16,842 [INFO] [MainThread] [root/controller.py:35]: Exiting Application...
+2025-11-17 16:18:16,953 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-11-17 16:18:16,953 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-11-17 16:18:16,953 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping SystemEventListener...
+2025-11-17 16:18:16,953 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping KomorebiEventListener...
+2025-11-17 16:18:16,957 [INFO] [Dummy-6] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-11-17 16:18:16,957 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:18:16,957 [DEBUG] [MainThread] [systray_widget/systray.py:513]: Saving state to disk
+2025-11-17 16:18:16,957 [DEBUG] [MainThread] [systray_widget/systray.py:517]: Saving state to C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 16:18:16,961 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-11-17 16:18:16,969 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-11-17 16:18:16,970 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-11-17 16:18:16,993 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 2492314
+2025-11-17 16:18:16,993 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 460550
+2025-11-17 16:19:20,130 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-17 16:19:20,130 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-17 16:19:20,131 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-17 16:19:20,388 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-11-17 16:19:21,388 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-17 16:19:23,030 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-17 16:19:23,030 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-17 16:19:23,031 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-17 16:19:23,100 [INFO] [Dummy-6] [root/event_listener.py:51]: Created named pipe yasb-085e95d1-c3b8-11f0-a0e3-10ffe005f6c7
+2025-11-17 16:19:23,152 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-17 16:19:23,152 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-17 16:19:23,153 [DEBUG] [MainThread] [systray_widget/systray.py:535]: Loading state from C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 16:19:23,160 [DEBUG] [TrayMonitor] [systray_widget/systray.py:58]: Systray thread is starting...
+2025-11-17 16:19:23,161 [DEBUG] [TaskbarService] [systray_widget/systray.py:72]: TaskbarService thread is starting...
+2025-11-17 16:19:23,163 [DEBUG] [TaskbarService] [root/tasks_service.py:75]: Found yasb systray hwnd: 66658
+2025-11-17 16:19:23,163 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 66658
+2025-11-17 16:19:23,185 [DEBUG] [MainThread] [systray_widget/systray.py:285]: Systray thread started
+2025-11-17 16:19:23,385 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 66658
+2025-11-17 16:19:23,385 [DEBUG] [TrayMonitor] [systray_widget/tray_monitor.py:228]: Finding real tray hwnd
+2025-11-17 16:19:23,392 [DEBUG] [MainThread] [systray_widget/tray_monitor.py:154]: Sending TaskbarCreated message: 49302
+2025-11-17 16:19:24,401 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:19:24,402 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:19:27,403 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:19:27,403 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:19:30,259 [INFO] [MainThread] [root/controller.py:15]: Reloading Bar from context menu...
+2025-11-17 16:19:30,366 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-11-17 16:19:30,366 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-11-17 16:19:30,372 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping KomorebiEventListener...
+2025-11-17 16:19:30,373 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping SystemEventListener...
+2025-11-17 16:19:30,376 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:19:30,377 [DEBUG] [MainThread] [systray_widget/systray.py:513]: Saving state to disk
+2025-11-17 16:19:30,377 [DEBUG] [MainThread] [systray_widget/systray.py:517]: Saving state to C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 16:19:30,377 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-11-17 16:19:30,382 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-11-17 16:19:30,383 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-11-17 16:19:30,411 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 66662
+2025-11-17 16:19:30,411 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 66658
+2025-11-17 16:19:30,635 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-17 16:19:30,636 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-17 16:19:30,636 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-17 16:19:30,767 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-11-17 16:19:31,219 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-17 16:19:31,290 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-17 16:19:31,291 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-17 16:19:31,291 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-17 16:19:31,309 [INFO] [Dummy-6] [root/event_listener.py:51]: Created named pipe yasb-0d4b02e2-c3b8-11f0-88e3-10ffe005f6c7
+2025-11-17 16:19:31,356 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-17 16:19:31,357 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-17 16:19:31,358 [DEBUG] [MainThread] [systray_widget/systray.py:535]: Loading state from C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 16:19:31,359 [DEBUG] [TrayMonitor] [systray_widget/systray.py:58]: Systray thread is starting...
+2025-11-17 16:19:31,359 [DEBUG] [TaskbarService] [systray_widget/systray.py:72]: TaskbarService thread is starting...
+2025-11-17 16:19:31,363 [DEBUG] [TaskbarService] [root/tasks_service.py:75]: Found yasb systray hwnd: 132102
+2025-11-17 16:19:31,363 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 132102
+2025-11-17 16:19:31,377 [DEBUG] [MainThread] [systray_widget/systray.py:285]: Systray thread started
+2025-11-17 16:19:31,578 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 132102
+2025-11-17 16:19:31,579 [DEBUG] [TrayMonitor] [systray_widget/tray_monitor.py:228]: Finding real tray hwnd
+2025-11-17 16:19:31,588 [DEBUG] [MainThread] [systray_widget/tray_monitor.py:154]: Sending TaskbarCreated message: 49302
+2025-11-17 16:19:33,051 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:19:33,051 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:19:33,831 [ERROR] [TrayMonitor] [root/app_icons.py:170]: GetIconInfo failed: 0
+2025-11-17 16:19:33,837 [ERROR] [TrayMonitor] [root/app_icons.py:170]: GetIconInfo failed: 0
+2025-11-17 16:19:35,593 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:19:35,593 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:19:36,807 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:19:36,807 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:19:41,564 [INFO] [Dummy-6] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-0d4b02e2-c3b8-11f0-88e3-10ffe005f6c7
+2025-11-17 16:19:42,468 [INFO] [MainThread] [root/controller.py:15]: Reloading Bar from context menu...
+2025-11-17 16:19:42,582 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-11-17 16:19:42,582 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-11-17 16:19:42,586 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping KomorebiEventListener...
+2025-11-17 16:19:42,586 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping SystemEventListener...
+2025-11-17 16:19:42,590 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:19:42,590 [DEBUG] [MainThread] [systray_widget/systray.py:513]: Saving state to disk
+2025-11-17 16:19:42,590 [DEBUG] [MainThread] [systray_widget/systray.py:517]: Saving state to C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 16:19:42,591 [INFO] [Dummy-6] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-11-17 16:19:42,591 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-11-17 16:19:42,597 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-11-17 16:19:42,597 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-11-17 16:19:42,679 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 132206
+2025-11-17 16:19:42,679 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 132102
+2025-11-17 16:19:42,829 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-17 16:19:42,829 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-17 16:19:42,829 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-17 16:19:42,949 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-11-17 16:19:43,402 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-17 16:19:43,476 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-17 16:19:43,478 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-17 16:19:43,478 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-17 16:19:43,504 [INFO] [Dummy-6] [root/event_listener.py:51]: Created named pipe yasb-148eb534-c3b8-11f0-886e-10ffe005f6c7
+2025-11-17 16:19:43,560 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-17 16:19:43,560 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-17 16:19:43,561 [DEBUG] [MainThread] [systray_widget/systray.py:535]: Loading state from C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 16:19:43,562 [DEBUG] [TrayMonitor] [systray_widget/systray.py:58]: Systray thread is starting...
+2025-11-17 16:19:43,562 [DEBUG] [TaskbarService] [systray_widget/systray.py:72]: TaskbarService thread is starting...
+2025-11-17 16:19:43,568 [DEBUG] [TaskbarService] [root/tasks_service.py:75]: Found yasb systray hwnd: 132434
+2025-11-17 16:19:43,568 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 132434
+2025-11-17 16:19:43,583 [DEBUG] [MainThread] [systray_widget/systray.py:285]: Systray thread started
+2025-11-17 16:19:43,597 [INFO] [Dummy-6] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-148eb534-c3b8-11f0-886e-10ffe005f6c7
+2025-11-17 16:19:43,783 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 132434
+2025-11-17 16:19:43,783 [DEBUG] [TrayMonitor] [systray_widget/tray_monitor.py:228]: Finding real tray hwnd
+2025-11-17 16:19:43,786 [DEBUG] [MainThread] [systray_widget/tray_monitor.py:154]: Sending TaskbarCreated message: 49302
+2025-11-17 16:19:44,594 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:19:45,940 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:19:45,957 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:19:47,137 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:19:47,146 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:19:47,791 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:19:47,791 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:20:17,654 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:20:17,662 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:20:40,088 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:20:40,096 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:20:45,666 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:20:45,666 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:29:31,826 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:29:31,828 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:43:22,219 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:43:22,227 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:43:31,363 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:43:31,371 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:44:59,673 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:44:59,682 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:45:14,624 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 16:45:14,633 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 16:45:20,434 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:45:20,434 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 16:46:03,125 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 16:46:03,125 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 17:28:46,861 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 17:28:46,872 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 17:28:57,967 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 17:28:57,975 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 17:48:01,252 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 17:48:01,261 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 17:48:03,494 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 17:48:04,316 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 17:48:04,316 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 17:48:04,721 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 17:48:04,731 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 18:54:46,332 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 18:54:46,342 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 18:54:55,628 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 18:54:55,628 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 18:54:58,063 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 18:54:58,063 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 18:55:28,189 [INFO] [MainThread] [root/controller.py:15]: Reloading Bar from context menu...
+2025-11-17 18:55:28,292 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-11-17 18:55:28,292 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-11-17 18:55:28,300 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping KomorebiEventListener...
+2025-11-17 18:55:28,300 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping SystemEventListener...
+2025-11-17 18:55:28,308 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 18:55:28,308 [DEBUG] [MainThread] [systray_widget/systray.py:513]: Saving state to disk
+2025-11-17 18:55:28,309 [DEBUG] [MainThread] [systray_widget/systray.py:517]: Saving state to C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 18:55:28,317 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-11-17 18:55:28,323 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-11-17 18:55:28,323 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-11-17 18:55:28,345 [INFO] [Dummy-6] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-11-17 18:55:28,413 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 132432
+2025-11-17 18:55:28,413 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 132434
+2025-11-17 18:55:29,309 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-17 18:55:29,310 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-17 18:55:29,310 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-17 18:55:29,608 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-11-17 18:55:30,665 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-17 18:55:32,380 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-17 18:55:32,380 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-17 18:55:32,380 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-17 18:55:32,480 [INFO] [Dummy-6] [root/event_listener.py:51]: Created named pipe yasb-d8eff468-c3cd-11f0-a34f-10ffe005f6c7
+2025-11-17 18:55:32,539 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-17 18:55:32,539 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-17 18:55:32,543 [DEBUG] [MainThread] [systray_widget/systray.py:535]: Loading state from C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 18:55:32,545 [DEBUG] [TrayMonitor] [systray_widget/systray.py:58]: Systray thread is starting...
+2025-11-17 18:55:32,546 [DEBUG] [TaskbarService] [systray_widget/systray.py:72]: TaskbarService thread is starting...
+2025-11-17 18:55:32,550 [DEBUG] [TaskbarService] [root/tasks_service.py:75]: Found yasb systray hwnd: 6489546
+2025-11-17 18:55:32,550 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 6489546
+2025-11-17 18:55:32,613 [DEBUG] [MainThread] [systray_widget/systray.py:285]: Systray thread started
+2025-11-17 18:55:32,639 [INFO] [Dummy-6] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-d8eff468-c3cd-11f0-a34f-10ffe005f6c7
+2025-11-17 18:55:32,779 [DEBUG] [TrayMonitor] [systray_widget/tray_monitor.py:228]: Finding real tray hwnd
+2025-11-17 18:55:32,815 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 6489546
+2025-11-17 18:55:32,820 [DEBUG] [MainThread] [systray_widget/tray_monitor.py:154]: Sending TaskbarCreated message: 49302
+2025-11-17 18:55:34,113 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 18:55:34,113 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 18:55:36,849 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 18:55:36,849 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 19:09:49,920 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:09:49,934 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:10:58,621 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 19:10:58,621 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 19:12:20,629 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:12:20,641 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:14:25,239 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:14:25,250 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:14:26,078 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:14:26,091 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:14:38,998 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:14:39,009 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:14:45,096 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:14:45,109 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:14:47,578 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 19:14:47,578 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 19:21:10,825 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:21:11,982 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:21:11,994 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:22:44,218 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:22:44,229 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:23:30,671 [INFO] [MainThread] [root/controller.py:15]: Reloading Bar from context menu...
+2025-11-17 19:23:30,779 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-11-17 19:23:30,779 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-11-17 19:23:30,783 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping SystemEventListener...
+2025-11-17 19:23:30,784 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping KomorebiEventListener...
+2025-11-17 19:23:30,789 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 19:23:30,789 [DEBUG] [MainThread] [systray_widget/systray.py:513]: Saving state to disk
+2025-11-17 19:23:30,789 [DEBUG] [MainThread] [systray_widget/systray.py:517]: Saving state to C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 19:23:30,790 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-11-17 19:23:30,794 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-11-17 19:23:30,794 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-11-17 19:23:30,795 [INFO] [Dummy-6] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-11-17 19:23:30,824 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 2752870
+2025-11-17 19:23:30,824 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 6489546
+2025-11-17 19:23:31,065 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-17 19:23:31,065 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-17 19:23:31,065 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-17 19:23:31,215 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-11-17 19:23:31,812 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-17 19:23:31,897 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-17 19:23:31,897 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-17 19:23:31,897 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-17 19:23:31,960 [INFO] [Dummy-6] [root/event_listener.py:51]: Created named pipe yasb-c201f17b-c3d1-11f0-a568-10ffe005f6c7
+2025-11-17 19:23:32,031 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-17 19:23:32,032 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-17 19:23:32,033 [DEBUG] [MainThread] [systray_widget/systray.py:535]: Loading state from C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 19:23:32,034 [DEBUG] [TrayMonitor] [systray_widget/systray.py:58]: Systray thread is starting...
+2025-11-17 19:23:32,034 [DEBUG] [TaskbarService] [systray_widget/systray.py:72]: TaskbarService thread is starting...
+2025-11-17 19:23:32,039 [DEBUG] [TaskbarService] [root/tasks_service.py:75]: Found yasb systray hwnd: 3344194
+2025-11-17 19:23:32,039 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 3344194
+2025-11-17 19:23:32,057 [DEBUG] [MainThread] [systray_widget/systray.py:285]: Systray thread started
+2025-11-17 19:23:32,094 [INFO] [Dummy-6] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-c201f17b-c3d1-11f0-a568-10ffe005f6c7
+2025-11-17 19:23:32,259 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 3344194
+2025-11-17 19:23:32,259 [DEBUG] [TrayMonitor] [systray_widget/tray_monitor.py:228]: Finding real tray hwnd
+2025-11-17 19:23:32,264 [DEBUG] [MainThread] [systray_widget/tray_monitor.py:154]: Sending TaskbarCreated message: 49302
+2025-11-17 19:23:34,031 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 19:23:34,031 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 19:23:36,732 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 19:23:36,732 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 19:24:36,197 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:24:36,212 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:33:58,368 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:33:58,378 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:34:08,697 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:34:13,061 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:34:13,075 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:34:48,940 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:34:48,955 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:34:54,344 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:34:54,924 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:34:54,934 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:34:56,149 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:35:13,157 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:35:13,169 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:38:32,897 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:38:32,913 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 19:47:15,730 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 19:47:15,744 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 20:16:37,475 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 20:16:37,489 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 21:34:18,410 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 21:34:18,424 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 21:34:21,261 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 21:34:21,263 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 21:50:15,843 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 21:50:15,855 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 21:50:41,641 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 21:50:41,654 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 21:52:04,689 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 21:52:04,700 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 21:52:11,557 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 21:52:11,557 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 21:55:49,232 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 21:55:49,249 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:00:18,990 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:00:19,004 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:04:25,325 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget powermenu --follow-focus
+2025-11-17 22:04:32,636 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:04:33,832 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:04:33,844 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:04:41,112 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:08:35,851 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:08:35,864 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:22:13,936 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:22:13,952 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:22:55,426 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:22:55,438 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:23:00,935 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 22:23:00,935 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 22:29:14,153 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:29:14,163 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:29:16,541 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 22:29:16,541 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 22:31:15,857 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:31:15,873 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:31:20,196 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 22:31:20,196 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 22:36:57,352 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:36:57,364 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:37:00,809 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 22:37:00,809 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 22:42:20,615 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:42:20,625 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:42:27,876 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-17 22:42:27,876 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 22:43:19,329 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-17 22:43:19,340 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-17 22:43:44,102 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget powermenu --follow-focus
+2025-11-17 22:43:45,182 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget powermenu --follow-focus
+2025-11-17 22:43:45,978 [INFO] [MainThread] [root/controller.py:35]: Exiting Application...
+2025-11-17 22:43:46,082 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-11-17 22:43:46,082 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-11-17 22:43:46,082 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping SystemEventListener...
+2025-11-17 22:43:46,082 [INFO] [MainThread] [root/bar_manager.py:83]: Stopping KomorebiEventListener...
+2025-11-17 22:43:46,086 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-17 22:43:46,086 [DEBUG] [MainThread] [systray_widget/systray.py:513]: Saving state to disk
+2025-11-17 22:43:46,086 [DEBUG] [MainThread] [systray_widget/systray.py:517]: Saving state to C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-17 22:43:46,101 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-11-17 22:43:46,110 [INFO] [Dummy-6] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-11-17 22:43:46,113 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-11-17 22:43:46,114 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-11-17 22:43:46,150 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 263448
+2025-11-17 22:43:46,150 [DEBUG] [MainThread] [systray_widget/utils.py:96]: Destroying window 3344194
+2025-11-18 11:04:24,162 [INFO] [MainThread] [root/log.py:59]: YASB v1.8.2
+2025-11-18 11:04:24,163 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.2
+2025-11-18 11:04:24,163 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-11-18 11:04:24,423 [DEBUG] [MainThread] [comtypes/__init__.py:149]: CoInitializeEx(None, 2)
+2025-11-18 11:04:25,432 [DEBUG] [MainThread] [tzlocal/win32.py:55]: Looking up time zone info from registry
+2025-11-18 11:04:27,227 [INFO] [MainThread] [root/bar_manager.py:76]: Starting KomorebiEventListener...
+2025-11-18 11:04:27,228 [INFO] [MainThread] [root/bar_manager.py:76]: Starting SystemEventListener...
+2025-11-18 11:04:27,228 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\azelm\.config\yasb
+2025-11-18 11:04:27,286 [INFO] [Dummy-6] [root/event_listener.py:51]: Created named pipe yasb-3401a3e6-c455-11f0-b8c2-10ffe005f6c7
+2025-11-18 11:04:27,342 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-11-18 11:04:27,342 [DEBUG] [Dummy-10] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-11-18 11:04:27,343 [DEBUG] [MainThread] [systray_widget/systray.py:535]: Loading state from C:\Users\azelm\AppData\Local\YASB\systray_state_AOC27G1G421738.json
+2025-11-18 11:04:27,353 [DEBUG] [TrayMonitor] [systray_widget/systray.py:58]: Systray thread is starting...
+2025-11-18 11:04:27,353 [DEBUG] [TaskbarService] [systray_widget/systray.py:72]: TaskbarService thread is starting...
+2025-11-18 11:04:27,359 [DEBUG] [TaskbarService] [root/tasks_service.py:75]: Found yasb systray hwnd: 66676
+2025-11-18 11:04:27,360 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 66676
+2025-11-18 11:04:27,360 [DEBUG] [TrayMonitor] [systray_widget/tray_monitor.py:228]: Finding real tray hwnd
+2025-11-18 11:04:27,417 [DEBUG] [MainThread] [systray_widget/systray.py:285]: Systray thread started
+2025-11-18 11:04:27,618 [DEBUG] [TaskbarService] [systray_widget/tasks_service.py:81]: Adding TaskbandHWND prop to hwnd 66676
+2025-11-18 11:04:27,630 [DEBUG] [MainThread] [systray_widget/tray_monitor.py:154]: Sending TaskbarCreated message: 49303
+2025-11-18 11:04:28,646 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-18 11:04:28,647 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-18 11:04:42,689 [INFO] [Dummy-6] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-3401a3e6-c455-11f0-b8c2-10ffe005f6c7
+2025-11-18 11:04:44,868 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-18 11:04:44,893 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-18 11:04:48,216 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-18 11:04:48,633 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-18 11:04:48,633 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-18 11:04:52,452 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-18 11:04:52,461 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-18 11:05:07,496 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-18 11:05:07,505 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-18 11:05:22,595 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-18 11:05:22,608 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'
+2025-11-18 11:05:27,359 [DEBUG] [MainThread] [systray_widget/systray.py:473]: Re-sorting widgets
+2025-11-18 11:05:27,359 [DEBUG] [MainThread] [systray_widget/systray.py:495]: Updating current state
+2025-11-18 11:06:03,073 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: toggle-widget launchpad --follow-focus
+2025-11-18 11:06:03,082 [DEBUG] [MainThread] [root/blurWindow.py:123]: Failed to apply settings: invalid literal for int() with base 16: 'eon'

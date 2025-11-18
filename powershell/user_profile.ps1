@@ -1,0 +1,1 @@
+oh-my-posh init pwsh --config "D:\ohmyposh\xtoys.omp.json" | Invoke-Expression
